@@ -2,7 +2,7 @@
 
 **Budżet całkowity: 750 000 zł.**
 
-Strony dopasowane w ostatnich 48 h i w budżecie: **0**. Do kontroli: **1**. Niedziałające/niezgodne linki: **3**.
+Strony dopasowane w ostatnich 48 h i w budżecie: **0**. Do kontroli: **0**. Niedziałające/niezgodne linki: **4**.
 
 ⚠️ Status `online_matched` oznacza dopasowanie zawartości strony, **nie** potwierdzenie dostępności przez sprzedającego.
 Szacunki są przed kredytem; rentowność jest modelowana. Rezerwa podatkowa PCC 2% jest domyślnym wariantem, nie rozstrzygnięciem prawnym.
@@ -14,10 +14,11 @@ _Brak ofert, które spełniły wszystkie warunki automatycznej weryfikacji._
 
 Pierwszeństwo mają prywatne oferty oraz 0% prowizji kupującego; wszystkie pozostałe pozostają do potwierdzenia.
 
-- **Gdynia, Podgórska** — 429 000 zł — `needs_manual_review` — Network error: TimeoutError; sprzedawca/prowizja: **owner_claim**, w CSV deklarowano właściciela; należy potwierdzić — https://www.olx.pl/d/oferta/3-pokojowe-mieszkanie-w-gdyni-obluzu-z-wyposazeniem-sprzedaz-prywatna-CID3-ID1c9Rp4.html
+_Brak._
 
 ## Wykluczone linki
 
+- **Gdynia, Podgórska** — `removed_link` — Listing link is gone; sale not proven — https://www.olx.pl/d/oferta/3-pokojowe-mieszkanie-w-gdyni-obluzu-z-wyposazeniem-sprzedaz-prywatna-CID3-ID1c9Rp4.html
 - **Gdynia, Witomino** — `removed_link` — Listing link is gone; sale not proven — https://www.olx.pl/d/oferta/wyposazone-2-pokoje-bez-dodatkowych-nakladow-finansowych-CID3-ID1cCPhR.html
 - **Gdynia, Redłowo** — `removed_link` — Listing link is gone; sale not proven — https://www.olx.pl/d/oferta/przytulne-mieszkanie-na-plycie-redlowskiej-CID3-ID1aQR63.html
 - **Gdańsk, Przymorze** — `removed_link` — Listing link is gone; sale not proven — https://www.olx.pl/d/oferta/sprzedam-atrakcyjne-mieszkanie-2-pokojowe-w-gdansku-przymorzu-idealne-do-zamieszkania-lub-jako-inwestycja-CID3-ID1b7Qf1.html
@@ -33,8 +34,8 @@ Wszystkie oferty odkryte przez RSS wymagają potwierdzenia ceny, dostępności i
 Jeżeli liczba aktualnie dopasowanych stron wynosi 0, system nie posiada podstaw do rekomendacji zakupu.
 ## Automatyczne kandydatury — Trójmiasto (najpierw właściciele i 0% prowizji)
 
-**1476** adresów w historii; **1137** kompletne, wstępnie w budżecie; **19** po raz pierwszy wykrytych w ostatnich 24 godzinach; **0** dopasowanych stron w ostatnich 48 godzinach.
-Podział według NIEPOTWIERDZONYCH informacji w treści: **2** deklaracji właściciela, **6** deklaracji 0% prowizji, **1127** nieznanych lub ogólnych haseł bez prowizji, **2** agencji/konfliktów/prowizji.
+**1480** adresów w historii; **1141** kompletne, wstępnie w budżecie; **12** po raz pierwszy wykrytych w ostatnich 24 godzinach; **0** dopasowanych stron w ostatnich 48 godzinach.
+Podział według NIEPOTWIERDZONYCH informacji w treści: **2** deklaracji właściciela, **6** deklaracji 0% prowizji, **1131** nieznanych lub ogólnych haseł bez prowizji, **2** agencji/konfliktów/prowizji.
 Źródła RSS ostatnio: **4 udanych**, **0 błędnych**.
 
 **WAŻNE:** frazy »bez pośredników« lub deklaracje 0% dla kupującego to tylko reklama. **NIE potwierdzenie sprzedaży bez prowizji**. Nieznana prowizja nie jest równa 0 zł. Żadne ogłoszenie nie staje się potwierdzoną aktywną ofertą tylko dlatego, że pojawiło się w RSS.
@@ -52,14 +53,14 @@ Podział według NIEPOTWIERDZONYCH informacji w treści: **2** deklaracji właś
 
 ### 2. Nieznany sprzedający lub prowizja — lista do wyjaśnienia
 
-- **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Chylonia, Młyńska, 459 000 PLN](https://domy.pl/mieszkanie/gdynia-chylonia-mlynska-3-pokoje-459000-pln-47m2-sba/dol1745477302) — **459 000 zł**, 47 m² (9 766 zł/m²); minimalny nakład modelowy **473 180 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T14:56:31+00:00.
-- **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Chylonia, Młyńska, 460 000 PLN](https://domy.pl/mieszkanie/gdynia-chylonia-mlynska-3-pokoje-460000-pln-47m2-sba/dol1745476476) — **460 000 zł**, 47 m² (9 787 zł/m²); minimalny nakład modelowy **474 200 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T14:56:31+00:00.
-- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Orunia-Św. Wojciech-Lipce, Orunia, Żuławska, 609 000 PLN](https://domy.pl/mieszkanie/gdansk-orunia_sw_wojciech_lipce-zulawska-3-pokoje-609000-pln-56m2-sba/dol1745458455) — **609 000 zł**, 56 m² (10 875 zł/m²); minimalny nakład modelowy **626 180 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T14:56:31+00:00.
-- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Wrzeszcz Górny, 445 967 PLN](https://domy.pl/mieszkanie/gdansk-wrzeszcz-2-pokoje-445967-pln-41m2-sba/dol1745476733) — **445 967 zł**, 41 m² (10 877 zł/m²); minimalny nakład modelowy **459 886 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T14:56:31+00:00.
-- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Wrzeszcz Górny, 447 660 PLN](https://domy.pl/mieszkanie/gdansk-wrzeszcz-2-pokoje-447660-pln-41m2-sba/dol1745476734) — **447 660 zł**, 41 m² (10 919 zł/m²); minimalny nakład modelowy **461 613 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T14:56:31+00:00.
-- **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Witomino, Konwaliowa, 489 000 PLN](https://domy.pl/mieszkanie/gdynia-witomino-konwaliowa-2-pokoje-489000-pln-43m2-sba/dol1745476575) — **489 000 zł**, 43 m² (11 372 zł/m²); minimalny nakład modelowy **503 780 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T14:56:31+00:00.
+- **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Dąbka, 649 000 PLN](https://domy.pl/mieszkanie/pomorskie-gdynia-pulkownika_stanislawa_dabka-4-pokoje-649000-pln-73m2-sba/dol1745478038) — **649 000 zł**, 73 m² (8 890 zł/m²); minimalny nakład modelowy **666 980 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-05T15:42:36+00:00.
 - **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Przymorze, Kołobrzeska, 529 000 PLN](https://domy.pl/mieszkanie/gdansk-przymorze-kolobrzeska-2-pokoje-529000-pln-44m2-sba/dol1745477718) — **529 000 zł**, 44 m² (12 023 zł/m²); minimalny nakład modelowy **544 580 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T23:12:45+00:00.
-- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Osowa, Galileusza, 461 160 PLN](https://domy.pl/mieszkanie/gdansk-osowa-galileusza-2-pokoje-461160-pln-38m2-sba/dol1745476691) — **461 160 zł**, 38 m² (12 136 zł/m²); minimalny nakład modelowy **475 383 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T14:56:31+00:00.
+- **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Oksywie, Godebskiego, 599 000 PLN](https://domy.pl/mieszkanie/gdynia-oksywie-cypriana_godebskiego-3-pokoje-599000-pln-49m2-sba/dol1745477588) — **599 000 zł**, 49 m² (12 224 zł/m²); minimalny nakład modelowy **615 980 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T23:12:45+00:00.
+- **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Chylonia, Chylońska, 649 999 PLN](https://domy.pl/mieszkanie/gdynia-chylonia-chylonska-3-pokoje-649999-pln-52m2-sba/dol1745477498) — **649 999 zł**, 52 m² (12 500 zł/m²); minimalny nakład modelowy **667 999 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T23:12:45+00:00.
+- **Gdańsk** — [Mieszkanie na sprzedaż: Gdański, Gdańsk, Pastelowa, 680 500 PLN](https://domy.pl/mieszkanie/pomorskie-gdansk-pastelowa-2-pokoje-680500-pln-54m2-sba/dol1745477973) — **680 500 zł**, 54 m² (12 602 zł/m²); minimalny nakład modelowy **699 110 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-05T15:42:36+00:00.
+- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Chełm, Jabłońskiego, 640 000 PLN](https://domy.pl/mieszkanie/gdansk-chelm-henryka_hubertusa_jablonskiego-2-pokoje-640000-pln-49m2-sba/dol1745477499) — **640 000 zł**, 49 m² (13 061 zł/m²); minimalny nakład modelowy **657 800 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T23:12:45+00:00.
+- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Przymorze, Jagiellońska, 575 000 PLN](https://domy.pl/mieszkanie/gdansk-przymorze-jagiellonska-2-pokoje-575000-pln-43m2-sba/dol1745477771) — **575 000 zł**, 43 m² (13 372 zł/m²); minimalny nakład modelowy **591 500 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T23:12:45+00:00.
+- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Ujeścisko-Łostowice, Świrskiego, 585 000 PLN](https://domy.pl/mieszkanie/gdansk-ujescisko_lostowice-swirskiego_10-2-pokoje-585000-pln-43m2-sba/dol1745477728) — **585 000 zł**, 43 m² (13 605 zł/m²); minimalny nakład modelowy **601 700 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-04T23:12:45+00:00.
 
 ### 3. Agencje, konflikty i prowizja kupującego — wyłącznie rezerwa
 
