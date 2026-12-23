@@ -34,9 +34,9 @@ Wszystkie oferty odkryte przez RSS wymagają potwierdzenia ceny, dostępności i
 Jeżeli liczba aktualnie dopasowanych stron wynosi 0, system nie posiada podstaw do rekomendacji zakupu.
 ## Automatyczne kandydatury — Trójmiasto (najpierw właściciele i 0% prowizji)
 
-**1991** adresów w historii; **1487** kompletne, wstępnie w budżecie; **30** po raz pierwszy wykrytych w ostatnich 24 godzinach; **0** dopasowanych stron w ostatnich 48 godzinach.
+**1991** adresów w historii; **1487** kompletne, wstępnie w budżecie; **26** po raz pierwszy wykrytych w ostatnich 24 godzinach; **0** dopasowanych stron w ostatnich 48 godzinach.
 Podział według NIEPOTWIERDZONYCH informacji w treści: **2** deklaracji właściciela, **14** deklaracji 0% prowizji, **1465** nieznanych lub ogólnych haseł bez prowizji, **6** agencji/konfliktów/prowizji.
-Źródła RSS ostatnio: **4 udanych**, **0 błędnych**.
+Źródła RSS ostatnio: **1 udanych**, **3 błędnych**.
 
 **WAŻNE:** frazy »bez pośredników« lub deklaracje 0% dla kupującego to tylko reklama. **NIE potwierdzenie sprzedaży bez prowizji**. Nieznana prowizja nie jest równa 0 zł. Żadne ogłoszenie nie staje się potwierdzoną aktywną ofertą tylko dlatego, że pojawiło się w RSS.
 
@@ -67,8 +67,8 @@ Podział według NIEPOTWIERDZONYCH informacji w treści: **2** deklaracji właś
 - **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Jasień, Potęgowska, 580 000 PLN](https://domy.pl/mieszkanie/gdansk-jasien-potegowska-2-pokoje-580000-pln-49m2-sba/dol1745557837) — **580 000 zł**, 49 m² (11 837 zł/m²); minimalny nakład modelowy **596 600 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-22T21:25:38+00:00.
 - **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Chylonia, Kartuska, 499 000 PLN](https://domy.pl/mieszkanie/gdynia-chylonia-kartuska-2-pokoje-499000-pln-42m2-sba/dol1745548615) — **499 000 zł**, 42 m² (11 881 zł/m²); minimalny nakład modelowy **513 980 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-22T14:11:08+00:00.
 - **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Wrzeszcz Dolny, Leczkowa, 479 000 PLN](https://domy.pl/mieszkanie/gdansk-wrzeszcz-konrada_leczkowa-2-pokoje-479000-pln-40m2-sba/dol1745556813) — **479 000 zł**, 40 m² (11 975 zł/m²); minimalny nakład modelowy **493 580 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-22T14:11:08+00:00.
-- **Gdynia** — [Mieszkanie na sprzedaż: Gdynia, Cisowa, Chylońska, 649 999 PLN](https://domy.pl/mieszkanie/gdynia-cisowa-chylonska-3-pokoje-649999-pln-52m2-sba/dol1745548551) — **649 999 zł**, 52 m² (12 500 zł/m²); minimalny nakład modelowy **667 999 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-21T22:59:21+00:00.
 - **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Oliwa, Grunwaldzka, 669 000 PLN](https://domy.pl/mieszkanie/gdansk-oliwa-aleja_grunwaldzka-3-pokoje-669000-pln-53m2-sba/dol1745558085) — **669 000 zł**, 53 m² (12 623 zł/m²); minimalny nakład modelowy **687 380 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-22T21:25:38+00:00.
+- **Gdańsk** — [Mieszkanie na sprzedaż: Gdańsk, Oliwa, Grunwaldzka, 669 000 PLN](https://domy.pl/mieszkanie/gdansk-oliwa-aleja_grunwaldzka-3-pokoje-669000-pln-53m2-sba/dol1745556783) — **669 000 zł**, 53 m² (12 623 zł/m²); minimalny nakład modelowy **687 380 zł**; sprzedający/prowizja: **unknown** (brak potwierdzenia właściciela i prowizji; NIEPOTWIERDZONE przez sprzedającego); status: portal blokuje kontrolę — niepotwierdzone; pierwszy raz wykryto 2026-12-22T14:11:08+00:00.
 
 ### 3. Agencje, konflikty i prowizja kupującego — wyłącznie rezerwa
 
